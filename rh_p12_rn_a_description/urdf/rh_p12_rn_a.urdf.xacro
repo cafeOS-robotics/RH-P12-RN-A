@@ -23,7 +23,7 @@
   <xacro:rh_p12_rn_a_gazebo prefix="$(arg prefix)" />
 
   <xacro:rh_p12_rn_a_system
-    name="RH-P12-RN-A-System" prefix="$(arg prefix)" use_sim="$(arg use_sim)"
+    name="RH_P12_RN_A_System" prefix="$(arg prefix)" use_sim="$(arg use_sim)"
     use_fake_hardware="$(arg use_fake_hardware)"
     fake_sensor_commands="$(arg fake_sensor_commands)"/>
 
